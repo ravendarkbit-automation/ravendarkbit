@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ravendarkbit.com/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ravendarkbit.com/assets/img-1.webp</image:loc>
+      <image:caption>Raven Darkbit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ravendarkbit.com/assets/img-2.webp</image:loc>
+      <image:caption>Raven Darkbit in London, with Big Ben and a red bus behind her</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ravendarkbit.com/assets/img-3.webp</image:loc>
+      <image:caption>Raven Darkbit at a café</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ravendarkbit.com/assets/img-4.webp</image:loc>
+      <image:caption>Raven Darkbit on a sunny London street</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ravendarkbit.com/assets/img-5.webp</image:loc>
+      <image:caption>Raven Darkbit in a neon-lit studio</image:caption>
+    </image:image>
   </url>
 </urlset>
